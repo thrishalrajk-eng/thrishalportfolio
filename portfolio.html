@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>THRISHAL RAJ K Portfolio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<style>
+  /* General Styles */
+  * {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  :root {
+    --primary: #6C63FF;
+    --secondary: #4A44C6;
+    --dark: #2A2D3E;
+    --light: #F5F5F7;
+    --accent: #FF6584;
+  }
+  body {
+    background-color: var(--dark);
+    color: var(--light);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  nav {
+    background-color: var(--primary);
+    padding: 10px 20px;
+  }
+  nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+  }
+  nav ul li a {
+    color: var(--light);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+  nav ul li a:hover {
+    color: var(--accent);
+  }
+  header {
+    text-align: center;
+    padding: 2rem 0;
+  }
+  header h1 {
+    font-size: 3rem;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+  section {
+    margin-bottom: 3rem;
+  }
+  h2 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 0.5rem;
+  }
+  p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+  }
+  ul.skills-list, ul.projects-list {
+    list-style-type: disc;
+    margin-left: 20px;
+  }
+  .skills-list li, .projects-list li {
+    margin-bottom: 0.7rem;
+  }
+  .progress-bar {
+    background-color: var(--secondary);
+    border-radius: 20px;
+    overflow: hidden;
+    height: 20px;
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+  .progress {
+    height: 100%;
+    background-color: var(--accent);
+    text-align: center;
+    color: white;
+    font-weight: 600;
+    line-height: 20px;
+  }
+  footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--primary);
+    color: var(--light);
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about-me">About Me</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#hobbies-skills">Hobbies & Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#goals">Goals</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <header id="home">
+    <h1>THRISHAL RAJ K</h1>
+    <p>Welcome to my personal portfolio</p>
+  </header>
+
+  <section id="about-me">
+    <h2>About Me</h2>
+    <p>My name is THRISHAL RAJ K. I am a dedicated student and band keyboard player with a passion for playing music and learning new instruments. I enjoy creative expression through music and strive to develop my skills continually.</p>
+  </section>
+
+  <section id="education">
+    <h2>Educational Journey</h2>
+    <ul>
+      <li>B.Tech at Mother Theresa Institution Of Engineering And Technology, Department AI&DS (Artificial Intelligence), 2024 - Present</li>
+      <li>Intermediate Education, 2022 - 2024, Sai Sree Chaithanya Junior College, Palamaner</li>
+      <li>High School, 2011 - 2022, Emmaus Swiss Referral Hospital School, Palamaner</li>
+    </ul>
+  </section>
+
+  <section id="hobbies-skills">
+    <h2>Hobbies & Skills</h2>
+    <p>Hobbies:</p>
+    <ul>
+      <li>Playing music</li>
+      <li>Learning new instruments</li>
+    </ul>
+
+    <p>Creativity & Skills:</p>
+    <div>Introducing new songs: 
+      <div class="progress-bar">
+        <div class="progress" style="width:70%;">70%</div>
+      </div>
+    </div>
+    <div>Band Keyboard Player: 
+      <div class="progress-bar">
+        <div class="progress" style="width:90%;">90%</div>
+      </div>
+    </div>
+    <div>Learning new things: 
+      <div class="progress-bar">
+        <div class="progress" style="width:75%;">75%</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul class="projects-list">
+      <li>Calculator - Completed</li>
+      <li>E-Commerce Website - Still Pending</li>
+      <li>Fashion Zone Website - Still Pending</li>
+    </ul>
+  </section>
+
+  <section id="goals">
+    <h2>Goals</h2>
+    <ul>
+      <li>To become a professional developer</li>
+      <li>To achieve good scores in my entire academics</li>
+      <li>To lead great companies and work with them</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Get in Touch</h2>
+    <p>Email: <a href="mailto:thrishalrajk@gmail.com" style="color: var(--accent);">thrishalrajk@gmail.com</a></p>
+    <p>Phone: 7989867166</p>
+    <p>Locality: Palamaner, India</p>
+  </section>
+</div>
+
+<footer>
+  <p>© 2025 THRISHAL RAJ K. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
